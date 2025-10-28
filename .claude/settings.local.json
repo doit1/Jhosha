@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3000/api/insights/chat/test-id -X POST -H \"Content-Type: application/json\" -d '{\"\"\"\"question\"\"\"\":\"\"\"\"test\"\"\"\"}')",
+      "Bash(node generate-insights-now.js)",
+      "Bash(node check-palm-scans.js)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

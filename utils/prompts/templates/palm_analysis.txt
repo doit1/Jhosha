@@ -1,0 +1,67 @@
+Analyze this palm image in detail and extract the following features in JSON format.
+
+Examine the palm carefully and identify:
+
+1. **Life Line**: Length (short/medium/long), depth (shallow/medium/deep), curvature (straight/curved), any breaks or chains, starting point, ending point, and a detailed description of what this reveals.
+
+2. **Heart Line**: Length, depth, curvature, ending point (where it terminates - between fingers, under a specific finger), any islands or breaks, and description of emotional nature.
+
+3. **Head Line**: Length, depth, curvature (straight/sloped/curved), separation from life line (attached/separated), any breaks or islands, and description of mental approach.
+
+4. **Fate Line**: Present or absent, if present: length, depth, starting point (wrist/palm base/mid-palm), ending point, clarity, and description of life direction and career path.
+
+5. **Mounts**: Assess the prominence of each mount (Jupiter, Saturn, Apollo, Mercury, Venus, Moon, Mars) as flat/normal/prominent. Describe what the prominent mounts indicate.
+
+6. **Hand Shape**: Overall shape type (earth/air/fire/water), palm size relative to fingers, finger length, finger shape, thumb position and flexibility, and description of the personality this suggests.
+
+Return ONLY valid JSON in this exact format:
+
+```json
+{
+  "life_line": {
+    "length": "short/medium/long",
+    "depth": "shallow/medium/deep",
+    "curvature": "straight/curved",
+    "breaks": "none/minor/major",
+    "description": "Detailed description..."
+  },
+  "heart_line": {
+    "length": "short/medium/long",
+    "depth": "shallow/medium/deep",
+    "curvature": "straight/curved",
+    "ending_point": "Describe where it ends",
+    "description": "Detailed description..."
+  },
+  "head_line": {
+    "length": "short/medium/long",
+    "depth": "shallow/medium/deep",
+    "curvature": "straight/slightly sloped/curved",
+    "separation_from_life_line": "attached/separated",
+    "description": "Detailed description..."
+  },
+  "fate_line": {
+    "present": true/false,
+    "length": "short/medium/long",
+    "depth": "shallow/medium/deep",
+    "starting_point": "Describe starting point",
+    "description": "Detailed description..."
+  },
+  "mounts": {
+    "jupiter": "flat/normal/prominent",
+    "saturn": "flat/normal/prominent",
+    "apollo": "flat/normal/prominent",
+    "mercury": "flat/normal/prominent",
+    "venus": "flat/normal/prominent",
+    "moon": "flat/normal/prominent",
+    "mars": "flat/normal/prominent"
+  },
+  "hand_shape": {
+    "type": "earth/air/fire/water",
+    "palm_size": "small/medium/large",
+    "finger_length": "short/medium/long",
+    "description": "Detailed description..."
+  }
+}
+```
+
+Be thorough and accurate in your analysis. Focus on what is clearly visible in the image.

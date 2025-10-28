@@ -1,0 +1,34 @@
+[dotenv@17.2.3] injecting env (15) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+✅ Supabase client initialized
+
+🚀 ============================================
+   Jhosha Backend Server
+   Port: 3000
+   Environment: development
+   ============================================
+
+🔐 Logging in user...
+Login error: AuthApiError: Invalid login credentials
+    at handleError (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/lib/fetch.js:76:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async _handleRequest (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/lib/fetch.js:119:9)
+    at async _request (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/lib/fetch.js:101:18)
+    at async SupabaseAuthClient.signInWithPassword (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/GoTrueClient.js:386:23)
+    at async login (/Users/ekincare/Documents/jhosha/controllers/authController.js:115:29) {
+  __isAuthError: true,
+  status: 400,
+  code: 'invalid_credentials'
+}
+🔐 Logging in user...
+Login error: AuthApiError: Invalid login credentials
+    at handleError (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/lib/fetch.js:76:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async _handleRequest (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/lib/fetch.js:119:9)
+    at async _request (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/lib/fetch.js:101:18)
+    at async SupabaseAuthClient.signInWithPassword (/Users/ekincare/Documents/jhosha/node_modules/@supabase/auth-js/dist/main/GoTrueClient.js:386:23)
+    at async login (/Users/ekincare/Documents/jhosha/controllers/authController.js:115:29) {
+  __isAuthError: true,
+  status: 400,
+  code: 'invalid_credentials'
+}

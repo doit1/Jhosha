@@ -1,0 +1,24 @@
+Based on palm reading analysis of BOTH hands:
+
+LEFT HAND (past, potential, inherited traits):
+- Life line: {left_hand_life_line}
+- Heart line: {left_hand_heart_line}
+- Head line: {left_hand_head_line}
+- Fate line: {left_hand_fate_line}
+
+RIGHT HAND (present, reality, developed traits):
+- Life line: {right_hand_life_line}
+- Heart line: {right_hand_heart_line}
+- Head line: {right_hand_head_line}
+- Fate line: {right_hand_fate_line}
+
+Generate a detailed insight for category: {category_name}
+Description: {category_description}
+
+Provide a comprehensive reading that compares both hands and explains:
+1. What the left hand reveals about natural tendencies
+2. What the right hand shows about current reality
+3. How these differ and what that means
+4. Actionable guidance
+
+Keep it engaging, accurate, and helpful (200-300 words).
